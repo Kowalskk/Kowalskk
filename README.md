@@ -1,6 +1,6 @@
 # Hi, I'm Saulo
 
-I build and run trading products for on-chain markets, deep in Hyperliquid, Polymarket and launchpad trading. My main project is Ktrade, a web trading terminal I took from idea to live trading on my own with AI-assisted development. I also do on-chain intelligence, tracing funds and wallets. Before crypto, 13 years running business development and a P&L.
+I build and run trading products for on-chain markets, deep in Hyperliquid, Polymarket and launchpad trading. My main project is Ktrade, a web trading terminal I took from idea to live trading on my own: market discovery, signals, wallet tracking and one-tap execution. I also do on-chain intelligence, tracing funds and wallets. Before crypto, 13 years running business development and a P&L.
 
 I'm not a software engineer by training. I build with AI-assisted tools (Claude Code, Cursor) and ship what I need as a trader.
 
@@ -10,9 +10,11 @@ Dubai, UAE (GMT+4) · Open to product roles in on-chain trading
 
 ### What I'm building now
 
-**[Ktrade](https://github.com/Kowalskk/ktrade-showcase)** · web trading terminal for Elysium (HyperEVM L2) · live
+**[Ktrade](https://github.com/Kowalskk/ktrade-showcase)** · multichain web trading terminal · live
 
-A terminal I took from idea to real trading on my own. Market discovery with new pairs and trending tokens, token pages with charts and trades, a wallet tracker, a portfolio and a live feed of launches and alerts. Every order is simulated on-chain before it is sent, with spending caps, a kill switch and a closed list of supported venues. It started in paper mode and moved to real execution in phases.
+Ktrade started as a tool to act on an edge I built over time: seeing new chains, wallets and launches early. It grew out of separate tools I made over months, all sharing one hub for data and wallet labels.
+
+The terminal has market discovery, token pages with charts and trades, a portfolio and a live alert feed. I built custom tools into it: bundle detection that draws a wallet graph per token, an X tracker and a live wallet tracker. Every order is simulated on-chain before it is sent, with spending caps, a kill switch and a closed list of venues.
 
 ![Ktrade Pulse](https://raw.githubusercontent.com/Kowalskk/ktrade-showcase/main/img/pulse.png)
 
@@ -20,17 +22,20 @@ The code is private because it holds wallet custody. A read-only guest demo is a
 
 ---
 
-### Other things I've shipped
+### Products
 
-| Project | What it does | Status |
+| Product | What it does | Status |
 |---|---|---|
-| **[OpenInterest](https://openinterest.vercel.app/markets)** | Open interest, funding and large trades across 530+ perp markets on Hyperliquid, tradeXYZ, Aster, Lighter and others | Live |
-| **[ProphetLabs](https://prophetlabs.vercel.app/)** · [repo](https://github.com/Kowalskk/prophetlabs) | Finds the same event on Polymarket, Kalshi and other prediction markets and shows where the prices differ | Live |
-| **Elysium trading bot** | Telegram bot to trade on Elysium, with a multi-user mode, a 1% fee and a referral share for whoever invited the user | Live, private |
-| **Alert feeds** | Telegram feeds for new launches, exchange listings, token unlocks and coordinated wallet activity | Live, private |
-| **[Prophet Strategies](https://github.com/Kowalskk/prophet_strategies)** | Polymarket strategy engine with backtesting | Built |
-| **[Solarized](https://github.com/Kowalskk/Solarized)** | Solana fund-flow tracing across multi-hop transfers | Built |
-| **[Funding Radar](https://github.com/Kowalskk/funding-radar)** | Funding-rate aggregator for Hyperliquid and Aster | Built |
+| **[Ktrade](https://github.com/Kowalskk/ktrade-showcase)** | Web trading terminal: discovery, signals, wallet tracking, live execution | Live |
+| **Trading Bot** | Multichain Telegram bot to trade early markets and new venues | Live, private |
+| **[OpenInterest](https://openinterest.vercel.app/markets)** | Open interest, funding and large trades across 530+ perp markets | Live |
+| **[KNTQ Dashboard](https://saulo-build.vercel.app/kntq)** | Tracks KNTQ buybacks, burns and supply from on-chain data, with flow charts | In development |
+| **Funding Radar** | Funding monitor across 12 perp exchanges plus an executor for hedged airdrop farming | In development |
+| **Watch Hub** | Watches exchange listings, launchpads, contract changes, websites and X accounts | Live 24/7, private |
+| **Alert Feeds** | Launch, listing, unlock and smart-money alerts for trader groups | Live 24/7, private |
+| **On-Chain Intelligence** | Traces exchange deposits to fresh wallets, groups coordinated wallets and writes case reports | Live, private |
+
+Earlier work: [ProphetLabs](https://prophetlabs.vercel.app/) (prediction-market comparison, paused), [Prophet Strategies](https://github.com/Kowalskk/prophet_strategies) and [Solarized](https://github.com/Kowalskk/Solarized).
 
 ---
 
@@ -42,4 +47,4 @@ The code is private because it holds wallet custody. A read-only guest demo is a
 
 ### Elsewhere
 
-[Portfolio](https://saulo-build.vercel.app) · [X @K0walskixd](https://x.com/K0walskixd) · [Telegram @kowalski659](https://t.me/kowalski659) · saulotorrado@gmail.com
+[Portfolio](https://saulo-build.vercel.app) · [CV (PDF)](https://saulo-build.vercel.app/assets/Saulo_Torrado_CV.pdf) · [X @K0walskixd](https://x.com/K0walskixd) · [Telegram @kowalski659](https://t.me/kowalski659) · saulotorrado@gmail.com
