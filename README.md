@@ -29,9 +29,9 @@ The code is private because it holds wallet custody. A read-only guest demo is a
 | **[Ktrade](https://github.com/Kowalskk/ktrade-showcase)** | Web trading terminal: discovery, signals, wallet tracking, live execution | Live |
 | **[Markets Portfolio](https://portfolio.ktradeapp.xyz)** | Live portfolio per entity across HyperCore, HyperEVM and Elysium, a global feed of how tracked entities are positioned, and lists of traders with large perps open in apps like pump.fun and FOMO | Live demo (read-only), in development |
 | **Trading Bot** | Multichain Telegram bot to trade early markets and new venues | Live, private |
-| **[OpenInterest](https://openinterest.vercel.app/markets)** | Open interest, funding and turnover across 1,280+ perp markets on 9 DEXs | Live |
+| **[OpenInterest](https://openinterest.vercel.app/markets)** | Open interest, funding and turnover across perp DEXs | Live |
 | **[KNTQ Dashboard](https://saulo-build.vercel.app/kntq)** | Tracks KNTQ buybacks, burns and supply from on-chain data, with flow charts | In development |
-| **Funding Radar** | Funding and order book cost across 12 perp exchanges, for hedged airdrop farming | Monitor live, executor in design |
+| **Funding Radar** | Funding and order book cost across perp exchanges, for hedged airdrop farming | Monitor live, executor in design |
 | **Watch Hub** | Watches exchange listings, launchpads, contract changes, websites and X accounts | Live 24/7, private |
 | **Cross-Chain Watcher** | Flags bridged tokens trading away from their origin price | Live 24/7, private |
 | **Alert Feeds** | Launch, listing, unlock and smart-money alerts for trader groups | Live 24/7, private |
